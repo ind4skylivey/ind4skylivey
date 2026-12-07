@@ -25,10 +25,10 @@
 
   <g transform="translate(55, 130)">
     <text class="stat-label">★ Stars</text>
-    <text x="140" class="stat-value">231</text>
+    <text x="140" class="stat-value">232</text>
 
     <text class="stat-label" x="280"> Repos</text>
-    <text x="410" class="stat-value">33</text>
+    <text x="410" class="stat-value">34</text>
 
     <text class="stat-label" x="540">⑂ Forks</text>
     <text x="670" class="stat-value">38</text>
@@ -39,7 +39,7 @@
       <tspan> · </tspan>
       <tspan id="lang2">Rust</tspan>
       <tspan> · </tspan>
-      <tspan id="lang3">CSS</tspan>
+      <tspan id="lang3">JavaScript</tspan>
     </text>
   </g>
 
